@@ -1,0 +1,12 @@
+{
+  "version": "lab8-20261109.1",
+  "ktests": ["runtime_probe", "capacity_and_try", "guard_scope", "blocking_wakeup", "multiple_waiters", "stress_conservation", "guard_context"],
+  "build_timeout": 600,
+  "kernel_runtime_timeout": 60,
+  "cleanup_timeout": 6,
+  "c_compile_timeout": 60,
+  "c_run_timeout": 20,
+  "default_repeats": 5,
+  "atomic_expected": 1000000,
+  "controlled_expected": 1
+}

@@ -1,0 +1,15 @@
+{
+  "rubric_version": "a3-v2-20261109",
+  "points": {"timer": 50, "priority": 50},
+  "timer_requests_ms": [1000, 5000],
+  "early_allowance_floor_ms": 250,
+  "early_allowance_fraction": 0.30,
+  "retry_band_floor_ms": 100,
+  "retry_band_fraction": 0.10,
+  "timer_attempts_max": 2,
+  "build_timeout_seconds": 150,
+  "run_timeout_seconds": 75,
+  "cleanup_timeout_seconds": 6,
+  "priority_orders": [0, 1, 2],
+  "priority_min_full_quanta": 2
+}

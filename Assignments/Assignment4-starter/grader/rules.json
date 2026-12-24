@@ -1,0 +1,9 @@
+{
+  "version": "a4-v2-20261122",
+  "questions": {"resources": 30, "blocking": 30, "symlink": 40},
+  "programs": {"resources": "efd_resources", "blocking": "efd_blocking", "symlink": "symlink"},
+  "build_timeout_seconds": 600,
+  "run_timeout_seconds": 75,
+  "cleanup_timeout_seconds": 6,
+  "output_limit_bytes": 1048576
+}
